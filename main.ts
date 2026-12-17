@@ -11,7 +11,7 @@ import { join } from "node:path";
  * fields the issues tab forever is not. Punchline lands last, in one read.
  */
 const entry =
-  "Just one more dependency: if I write those three lines myself, I become the maintainer—and the issues tab is where strangers yell at you for free, forever.";
+  "Just one more dependency: writing those three lines myself makes me the maintainer, and its issues tab is where strangers yell at you for free—forever.";
 
 // Gate: a single line, 1–200 characters, no surrounding whitespace.
 if (entry !== entry.trim() || /[\r\n]/.test(entry)) {
